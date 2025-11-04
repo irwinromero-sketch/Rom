@@ -1,0 +1,91 @@
+body { 
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0a0a0f;
+    color: #e5e5e5;
+}
+
+header {
+    text-align: center;
+    background: #111;
+    padding: 20px;
+    border-bottom: 3px solid #9d00ff;
+}
+
+nav a {
+    color: #9d00ff;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px #9d00ff;
+}
+
+main {
+    width: 50%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    border: 2px solid #9d00ff;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #9d00ff;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 0 8px #9d00ff;
+}
+button:hover {
+    background: #c800ff;
+    box-shadow: 0 0 12px #c800ff;
+}
+
+.social-link {
+    display: block;
+    margin: 15px auto;
+    text-decoration: none;
+    color: #e5e5e5;
+    background: #111;
+    padding: 10px;
+    border-radius: 8px;
+    width: fit-content;
+    border: 1px solid #9d00ff;
+}
+.social-link:hover {
+    background: #1a1a1a;
+    box-shadow: 0 0 8px #9d00ff;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+.social-link span {
+    vertical-align: middle;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    main {
+        width: 85%;
+        margin-top: 25px;
+    }
+}
